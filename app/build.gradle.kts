@@ -9,7 +9,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.shohirev_pr4"
-        minSdk = 36
+        minSdk = 32
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
